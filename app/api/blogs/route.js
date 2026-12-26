@@ -1,4 +1,5 @@
 import { NextResponse } from 'next/server';
+import { revalidatePath } from 'next/cache';
 import dbConnect from '@/lib/dbConnect';
 import Blog from '@/models/Blog';
 import { initialBlogs } from '@/lib/seedData';
@@ -51,6 +52,10 @@ export async function POST(request) {
       category: category || 'Study Abroad',
       publishedAt: new Date(),
     });
+
+    revalidatePath('/blog');
+    revalidatePath(`/blog/${calculatedSlug}`);
+    revalidatePath('/sitemap.xml');
 
     return NextResponse.json({ success: true, data: blog }, { status: 201 });
   } catch (error) {

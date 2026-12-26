@@ -1,7 +1,7 @@
 import { siteConfig, getCanonicalUrl } from '@/lib/siteConfig';
 
 export const metadata = {
-  title: 'Contact 13 Dreams Consultants | Bareilly & Khatima Offices',
+  title: 'Contact Us | Bareilly & Khatima Offices',
   description:
     'Contact 13 Dreams Consultants for expert overseas education and student visa guidance. Visit our Bareilly or Khatima branches or reach us by phone and WhatsApp.',
   alternates: {

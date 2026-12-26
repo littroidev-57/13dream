@@ -1,6 +1,7 @@
 'use client';
 
 import React, { useState } from 'react';
+import { siteConfig } from '@/lib/siteConfig';
 
 const REVIEWS = [
   {
@@ -286,8 +287,8 @@ export default function GoogleReviewsSection() {
               <i className="fa-solid fa-star"></i>
               <i className="fa-solid fa-star"></i>
             </div>
-            <span className="text-xs font-extrabold text-amber-300">4.8 / 5.0</span>
-            <span className="text-[11px] text-gray-400 hidden sm:inline">(116+ Google Reviews)</span>
+            <span className="text-xs font-extrabold text-amber-300">{siteConfig.googleRating} / 5.0</span>
+            <span className="text-[11px] text-gray-400 hidden sm:inline">({siteConfig.googleReviewCount}+ Google Reviews)</span>
             <i className="fa-solid fa-arrow-up-right-from-square text-[10px] text-gray-400 ml-1"></i>
           </a>
 
@@ -418,7 +419,7 @@ export default function GoogleReviewsSection() {
                 className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-white/10 hover:bg-white/20 text-white text-xs font-bold transition-colors border border-white/10"
               >
                 <i className="fa-brands fa-google text-amber-400 text-xs"></i>
-                <span>All 116+ Google Reviews</span>
+                <span>All {siteConfig.googleReviewCount}+ Google Reviews</span>
               </a>
               <a
                 href="https://wa.me/919759053463?text=Hi%2013%20Dreams%2C%20I%20saw%20your%20student%20reviews%20and%20would%20like%20to%20book%20a%20free%20counseling%20session"

@@ -1,7 +1,15 @@
+import { Poppins } from 'next/font/google';
 import './globals.css';
 import LayoutChrome from '@/components/UI/LayoutChrome';
 import JsonLd from '@/components/SEO/JsonLd';
 import { siteConfig } from '@/lib/siteConfig';
+
+const poppins = Poppins({
+  subsets: ['latin'],
+  weight: ['300', '400', '500', '600', '700', '800'],
+  variable: '--font-poppins',
+  display: 'swap',
+});
 
 export const viewport = {
   width: 'device-width',
@@ -22,8 +30,6 @@ export const metadata = {
     'Visa Filing in Bareilly',
     'Best Study Visa Filing in Bareilly',
     'Best IELTS Coaching in Bareilly',
-    'Best ILTS Coaching',
-    'Best ILTS Coaching in Bareilly',
     'IELTS Coaching in Bareilly',
     'Top IELTS Coaching Institute Bareilly',
     'Best PTE Coaching in Bareilly',
@@ -80,7 +86,7 @@ export const metadata = {
 };
 
 export default function RootLayout({ children }) {
-  // Organization & LocalBusiness JSON-LD for Rich Snippets (4.9 Stars on Google)
+  // Organization & LocalBusiness JSON-LD (aligned with Google Business Profile)
   const organizationSchema = {
     '@context': 'https://schema.org',
     '@type': ['EducationalOrganization', 'LocalBusiness'],
@@ -100,15 +106,14 @@ export default function RootLayout({ children }) {
     foundingDate: '2011',
     aggregateRating: {
       '@type': 'AggregateRating',
-      ratingValue: '4.9',
-      reviewCount: '482',
+      ratingValue: siteConfig.googleRating,
+      reviewCount: siteConfig.googleReviewCount,
       bestRating: '5',
       worstRating: '1',
     },
     knowsAbout: [
-      'Best Visa Filing in Bareilly',
-      'Best IELTS Coaching in Bareilly',
-      'Best ILTS Coaching',
+      'Visa Filing in Bareilly',
+      'IELTS Coaching in Bareilly',
       'Study Abroad Guidance',
       'Overseas University Admissions',
       'Student Visa Consultation',
@@ -210,7 +215,7 @@ export default function RootLayout({ children }) {
           'Saturday',
         ],
         opens: '09:30',
-        closes: '18:30',
+        closes: '18:00',
       },
     ],
   };
@@ -233,15 +238,12 @@ export default function RootLayout({ children }) {
   };
 
   return (
-    <html lang="en">
+    <html lang="en" className={poppins.variable}>
       <head>
-        <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=5" />
         <meta name="geo.region" content="IN-UP" />
         <meta name="geo.placename" content="Bareilly" />
         <meta name="geo.position" content="28.3670;79.4304" />
         <meta name="ICBM" content="28.3670, 79.4304" />
-        <link rel="icon" type="image/png" href="/icon.png" />
-        <link rel="apple-touch-icon" href="/icon.png" />
         <JsonLd data={organizationSchema} />
         <JsonLd data={websiteSchema} />
       </head>

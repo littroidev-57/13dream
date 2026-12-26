@@ -7,7 +7,7 @@ import { siteConfig, getCanonicalUrl } from '@/lib/siteConfig';
 import { destinationsData } from '@/lib/seedData';
 
 export const metadata = {
-  title: 'Study Abroad Consultants | Top Overseas Education Advisory | 13 Dreams',
+  title: 'Study Abroad Consultants & Overseas Education Advisory',
   description:
     'Comprehensive guide to studying abroad for Indian students. Learn about university admissions, popular countries (Canada, UK, Australia, USA, Germany, Malta, Singapore, Netherlands), tuition costs, scholarships, and post-study work visas with 13 Dreams Consultants.',
   keywords: [

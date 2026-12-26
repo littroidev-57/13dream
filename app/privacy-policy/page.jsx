@@ -4,7 +4,7 @@ import JsonLd from '@/components/SEO/JsonLd';
 import { siteConfig, getCanonicalUrl } from '@/lib/siteConfig';
 
 export const metadata = {
-  title: 'Privacy Policy | 13 Dreams Consultants Bareilly',
+  title: 'Privacy Policy',
   description:
     'Read the official Privacy Policy of 13 Dreams Consultants Private Limited. Understand how we collect, safeguard, and process your student visa enquiry data.',
   alternates: {

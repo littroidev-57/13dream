@@ -6,12 +6,11 @@ import JsonLd from '@/components/SEO/JsonLd';
 import { siteConfig, getCanonicalUrl } from '@/lib/siteConfig';
 
 export const metadata = {
-  title: 'Top Courses to Study Abroad & Best IELTS Coaching | 13 Dreams',
+  title: 'Top Courses to Study Abroad & Best IELTS Coaching',
   description:
     'Discover high-paying overseas degrees & best IELTS/PTE coaching in Bareilly at 13 Dreams Consultants. Expert preparation and course shortlisting for Canada, UK, Australia, USA & Germany.',
   keywords: [
     'Best IELTS Coaching in Bareilly',
-    'Best ILTS Coaching',
     'PTE Coaching in Bareilly',
     'Courses to Study Abroad',
     'Best Degrees to Study Abroad',

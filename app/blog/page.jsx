@@ -7,7 +7,7 @@ import { initialBlogs } from '@/lib/seedData';
 import { siteConfig, getCanonicalUrl } from '@/lib/siteConfig';
 
 export const metadata = {
-  title: 'Blog & Study Abroad News | 13 Dreams Consultants',
+  title: 'Blog & Study Abroad News',
   description:
     'Stay updated with latest study visa policies, European PR options, IELTS/PTE preparation tips, and overseas university updates.',
   alternates: {

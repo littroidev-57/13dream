@@ -5,7 +5,7 @@ import { siteConfig, getCanonicalUrl } from '@/lib/siteConfig';
 import { BROCHURES } from '@/lib/brochuresData';
 
 export const metadata = {
-  title: 'Official Study Abroad E-Magazines & Visa Brochures 2025–2026 | 13 Dreams',
+  title: 'Study Abroad E-Magazines & Visa Brochures 2025–2026',
   description:
     'Explore official Study Visa E-Magazines for Canada, Australia, UK, Germany, USA, and New Zealand. Interactive 3D flipbook reader, PR pathways, IELTS cutoffs, and comprehensive country guides.',
   keywords: [

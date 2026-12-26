@@ -3,7 +3,7 @@ import { instagramReelsData } from '@/lib/instagramReelsData';
 import { siteConfig, getCanonicalUrl } from '@/lib/siteConfig';
 
 export const metadata = {
-  title: 'Visa Success Stories (Instagram Reels) | 13 Dreams Consultants',
+  title: 'Visa Success Stories (Instagram Reels)',
   description:
     'Watch real student celebrations, visa handover moments, and study visa grant reels directly from 13 Dreams Consultants Instagram.',
   alternates: {

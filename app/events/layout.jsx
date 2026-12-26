@@ -1,7 +1,7 @@
 import { siteConfig, getCanonicalUrl } from '@/lib/siteConfig';
 
 export const metadata = {
-  title: 'Education Fairs & Seminars | 13 Dreams Consultants',
+  title: 'Education Fairs & Seminars',
   description:
     'Explore overseas education fairs, university delegate interaction seminars, and pre-departure briefings hosted by 13 Dreams Consultants.',
   alternates: {

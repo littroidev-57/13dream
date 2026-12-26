@@ -6,7 +6,7 @@ import JsonLd from '@/components/SEO/JsonLd';
 import { siteConfig, getCanonicalUrl } from '@/lib/siteConfig';
 
 export const metadata = {
-  title: 'Compare Study Abroad Countries 2027 | Tuition, Work Visas & PR - 13 Dreams',
+  title: 'Compare Study Abroad Countries 2027: Tuition, Work Visas & PR',
   description:
     'Compare top study destinations: UK, Canada, Australia, USA, Germany, Netherlands, Malta, Singapore by tuition fees, post-study work permits (PSWP), living costs, and PR eligibility with 13 Dreams Consultants.',
   keywords: [

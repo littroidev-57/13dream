@@ -10,7 +10,7 @@ import path from 'path';
 import { siteConfig, getCanonicalUrl } from '@/lib/siteConfig';
 
 export const metadata = {
-  title: 'Our Overseas Education & Visa Services | 13 Dreams Consultants',
+  title: 'Overseas Education & Visa Services',
   description:
     'Explore the full suite of overseas education services by 13 Dreams Consultants: course counseling, university admissions, visa processing, scholarships, and pre-departure assistance.',
   alternates: {

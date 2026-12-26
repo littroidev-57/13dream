@@ -4,7 +4,7 @@ import JsonLd from '@/components/SEO/JsonLd';
 import { siteConfig, getCanonicalUrl } from '@/lib/siteConfig';
 
 export const metadata = {
-  title: 'Apply Online | Best Visa Filing in Bareilly & Best IELTS Coaching | 13 Dreams',
+  title: 'Apply Online | Best Visa Filing & IELTS Coaching in Bareilly',
   description:
     'Apply online for the best visa filing in Bareilly and top-rated IELTS coaching. 100% free profile evaluation, 300+ partner universities, 5,000+ successful visa holders for Canada, Australia, UK, USA & Europe at 13 Dreams Bareilly.',
   keywords: [
@@ -12,8 +12,6 @@ export const metadata = {
     'visa filing in bareilly',
     'best study visa filing in bareilly',
     'best ielts coaching in bareilly',
-    'best ilts coaching',
-    'best ilts coaching in bareilly',
     'ielts coaching in bareilly',
     'apply for student visa online',
     'apply online visa filing',
@@ -86,8 +84,8 @@ export default function ApplyPage() {
         priceRange: '₹0 - Free Consultation',
         aggregateRating: {
           '@type': 'AggregateRating',
-          ratingValue: '4.9',
-          reviewCount: '482',
+          ratingValue: siteConfig.googleRating,
+          reviewCount: siteConfig.googleReviewCount,
           bestRating: '5',
           worstRating: '1',
         },

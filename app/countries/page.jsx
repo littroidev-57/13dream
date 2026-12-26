@@ -5,7 +5,7 @@ import { destinationsData } from '@/lib/seedData';
 import { siteConfig, getCanonicalUrl } from '@/lib/siteConfig';
 
 export const metadata = {
-  title: 'Top Study Abroad Countries | 13 Dreams Consultants',
+  title: 'Top Study Abroad Countries',
   description:
     'Explore study abroad destinations worldwide with 13 Dreams Consultants: Canada, Australia, United Kingdom, USA, New Zealand, Germany, Netherlands, Malta, and Singapore.',
   keywords: [
