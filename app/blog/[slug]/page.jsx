@@ -6,7 +6,13 @@ import dbConnect from '@/lib/dbConnect';
 import Blog from '@/models/Blog';
 import { initialBlogs } from '@/lib/seedData';
 import JsonLd from '@/components/SEO/JsonLd';
-import { siteConfig, getCanonicalUrl } from '@/lib/siteConfig';
+import { siteConfig, getCanonicalUrl, stripBrandSuffix } from '@/lib/siteConfig';
+
+export const revalidate = 300;
+
+function escapeRegex(value) {
+  return value.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+}
 
 async function getBlog(slug) {
   const cleanSlug = decodeURIComponent(slug).toLowerCase().trim();
@@ -16,7 +22,7 @@ async function getBlog(slug) {
       $or: [
         { slug: slug },
         { slug: cleanSlug },
-        { slug: new RegExp(`^${cleanSlug}$`, 'i') }
+        { slug: new RegExp(`^${escapeRegex(cleanSlug)}$`, 'i') }
       ]
     }).lean();
     if (blog) return JSON.parse(JSON.stringify(blog));
@@ -45,13 +51,14 @@ export async function generateMetadata({ params }) {
   const blog = await getBlog(slug);
 
   if (!blog) {
-    return { title: 'Article Not Found | 13 Dreams Consultants' };
+    return { title: 'Article Not Found' };
   }
 
   const canonical = getCanonicalUrl(`/blog/${slug}`);
+  const cleanTitle = stripBrandSuffix(blog.title);
 
   return {
-    title: `${blog.title} | 13 Dreams Consultants`,
+    title: cleanTitle,
     description: blog.excerpt,
     alternates: {
       canonical,
@@ -140,7 +147,8 @@ export default async function BlogPostPage({ params }) {
       <JsonLd data={breadcrumbSchema} />
 
       <PageBanner
-        title={blog.title}
+        title={blog.category || 'Blog Article'}
+        as="p"
         breadcrumbs={[
           { label: 'Blog', href: '/blog' },
           { label: blog.category || 'Article', href: null },

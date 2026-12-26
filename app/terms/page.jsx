@@ -4,7 +4,7 @@ import JsonLd from '@/components/SEO/JsonLd';
 import { siteConfig, getCanonicalUrl } from '@/lib/siteConfig';
 
 export const metadata = {
-  title: 'Terms of Service & Conditions | 13 Dreams Consultants Bareilly',
+  title: 'Terms of Service & Conditions',
   description:
     'Review the Terms of Service of 13 Dreams Consultants Private Limited regarding our overseas education counselling, university admission assistance, and visa advisory services.',
   alternates: {
@@ -117,10 +117,10 @@ export default function TermsPage() {
                   For any clarifications regarding these Terms of Service, please contact our administrative desk:
                 </p>
                 <div className="mt-3 text-sm space-y-1 text-gray-800 font-medium">
-                  <p><strong>13 Dreams Consultants Private Limited</strong></p>
-                  <p>Luthra Tower 2nd Floor C 56, Opp. LIC Office, Ekta Nagar, Bareilly, UP 243122</p>
+                  <p><strong>{siteConfig.siteName}</strong></p>
+                  <p>{siteConfig.offices[0].streetAddress}, {siteConfig.offices[0].addressLocality}, UP {siteConfig.offices[0].postalCode}</p>
                   <p>Email: <a href={`mailto:${siteConfig.email}`} className="text-red-600 underline">{siteConfig.email}</a></p>
-                  <p>Phone: <a href="tel:+919634777761" className="text-red-600 underline">+91 96347 77761</a></p>
+                  <p>Phone: <a href={`tel:${siteConfig.phone.replace(/\s+/g, '')}`} className="text-red-600 underline">{siteConfig.phone}</a></p>
                 </div>
               </section>
             </div>

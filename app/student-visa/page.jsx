@@ -6,7 +6,7 @@ import JsonLd from '@/components/SEO/JsonLd';
 import { siteConfig, getCanonicalUrl } from '@/lib/siteConfig';
 
 export const metadata = {
-  title: 'Best Visa Filing in Bareilly & Student Visa Consultants | 13 Dreams',
+  title: 'Best Visa Filing in Bareilly & Student Visa Consultants',
   description:
     'Ranked #1 for best visa filing in Bareilly. Expert student visa consultancy for Canada, UK, USA, Australia, Germany, Malta, Singapore, and Europe with over 5,000+ visa approvals and complete SOP scrutiny.',
   keywords: [

@@ -21,8 +21,6 @@ const storyConfig = {
     badgeLabel: 'IELTS 7.5+ Band',
     keywords: [
       'best ielts coaching in bareilly',
-      'best ilts coaching',
-      'best ilts coaching in bareilly',
       'ielts coaching in bareilly',
       'top ielts institute in bareilly',
       'ielts classes bareilly',
@@ -48,7 +46,7 @@ const storyConfig = {
 };
 
 import JsonLd from '@/components/SEO/JsonLd';
-import { siteConfig, getCanonicalUrl } from '@/lib/siteConfig';
+import { siteConfig, getCanonicalUrl, stripBrandSuffix } from '@/lib/siteConfig';
 
 export async function generateMetadata({ params }) {
   const { type } = await params;
@@ -58,7 +56,7 @@ export async function generateMetadata({ params }) {
   const canonical = getCanonicalUrl(`/story/${type}`);
 
   return {
-    title: config.metaTitle,
+    title: stripBrandSuffix(config.metaTitle),
     description: config.metaDesc,
     keywords: config.keywords,
     alternates: {
@@ -110,11 +108,11 @@ export default async function StoryTypePage({ params }) {
       url: siteConfig.siteUrl,
       address: {
         '@type': 'PostalAddress',
-        streetAddress: 'Luthra Tower 2nd Floor C 56, Opp. LIC Office, Ekta Nagar',
-        addressLocality: 'Bareilly',
-        addressRegion: 'Uttar Pradesh',
-        postalCode: '243122',
-        addressCountry: 'IN',
+        streetAddress: siteConfig.offices[0].streetAddress,
+        addressLocality: siteConfig.offices[0].addressLocality,
+        addressRegion: siteConfig.offices[0].addressRegion,
+        postalCode: siteConfig.offices[0].postalCode,
+        addressCountry: siteConfig.offices[0].addressCountry,
       },
     },
   };

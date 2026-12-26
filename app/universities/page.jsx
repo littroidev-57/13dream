@@ -6,7 +6,7 @@ import JsonLd from '@/components/SEO/JsonLd';
 import { siteConfig, getCanonicalUrl } from '@/lib/siteConfig';
 
 export const metadata = {
-  title: 'Partner Universities & Global Colleges | 13 Dreams Consultants',
+  title: 'Partner Universities & Global Colleges',
   description:
     'Explore 300+ accredited partner universities across Canada, UK, Australia, USA, Germany, and New Zealand. Get fast-track admissions and scholarship guidance with 13 Dreams Consultants.',
   alternates: {

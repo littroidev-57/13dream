@@ -24,8 +24,6 @@ export const metadata = {
     'Visa Filing in Bareilly',
     'Best Study Visa Filing in Bareilly',
     'Best IELTS Coaching in Bareilly',
-    'Best ILTS Coaching',
-    'Best ILTS Coaching in Bareilly',
     'IELTS Coaching in Bareilly',
     'Top IELTS Institute Bareilly',
     'PTE Coaching in Bareilly',
@@ -55,7 +53,7 @@ export const metadata = {
 export default function HomePage() {
   return (
     <>
-      {/* 1. Main Hero Banner with Corporate Counselor & Google 4.9★ Badge */}
+      {/* 1. Main Hero Banner with Corporate Counselor & Google 4.8★ Badge */}
       <HeroBanner />
 
       {/* 2. Glorious Experience Highlights (15 Years / Best Agency / Partners) */}
@@ -73,7 +71,7 @@ export default function HomePage() {
       {/* 6. Dedicated IELTS & PTE Coaching Showcase (Score 7.5+ & 65+) */}
       <CoachingSection />
 
-      {/* 7. Google 4.9★ Verified Reviews & Real Student Experiences */}
+      {/* 7. Google 4.8★ Verified Reviews & Real Student Experiences */}
       <GoogleReviewsSection />
 
       {/* 8. Success Stories (Student Video Reviews & Instagram Reels) */}

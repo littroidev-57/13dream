@@ -8,6 +8,10 @@ const nextConfig = {
       },
       {
         protocol: 'https',
+        hostname: 'www.13dreamsconsultants.com',
+      },
+      {
+        protocol: 'https',
         hostname: 'res.cloudinary.com',
       },
       {
@@ -103,6 +107,11 @@ const nextConfig = {
       },
       {
         source: '/apply.php',
+        destination: '/apply',
+        permanent: true,
+      },
+      {
+        source: '/RegisterForm',
         destination: '/apply',
         permanent: true,
       },

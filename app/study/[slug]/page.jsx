@@ -2,7 +2,7 @@ import { notFound } from 'next/navigation';
 import CountryDetailTemplate from '@/components/UI/CountryDetailTemplate';
 import JsonLd from '@/components/SEO/JsonLd';
 import { countryPageData } from '@/lib/pageData';
-import { siteConfig, getCanonicalUrl } from '@/lib/siteConfig';
+import { siteConfig, getCanonicalUrl, stripBrandSuffix } from '@/lib/siteConfig';
 
 // Generate all valid country slugs at build time
 export function generateStaticParams() {
@@ -18,7 +18,7 @@ export async function generateMetadata({ params }) {
   const canonical = getCanonicalUrl(`/study/${slug}`);
 
   return {
-    title: data.metaTitle,
+    title: stripBrandSuffix(data.metaTitle),
     description: data.metaDesc,
     keywords: data.keywords || [
       `Study in ${data.countryName}`,

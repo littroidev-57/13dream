@@ -94,7 +94,7 @@ export async function generateStaticParams() {
 }
 
 import JsonLd from '@/components/SEO/JsonLd';
-import { siteConfig, getCanonicalUrl } from '@/lib/siteConfig';
+import { siteConfig, getCanonicalUrl, stripBrandSuffix } from '@/lib/siteConfig';
 
 // Dynamic metadata per service
 export async function generateMetadata({ params }) {
@@ -102,13 +102,14 @@ export async function generateMetadata({ params }) {
   const service = await getService(slug);
 
   if (!service) {
-    return { title: 'Service Not Found | 13 Dreams Consultants' };
+    return { title: 'Service Not Found' };
   }
 
   const canonical = getCanonicalUrl(`/service/${slug}`);
+  const rawTitle = service.metaTitle || service.title;
 
   return {
-    title: service.metaTitle || `${service.title} | 13 Dreams Consultants`,
+    title: stripBrandSuffix(rawTitle),
     description:
       service.metaDesc ||
       service.subtitle ||
