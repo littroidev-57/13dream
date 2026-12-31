@@ -95,11 +95,11 @@ export default function SidebarPopup({ isOpen, onClose }) {
               <div className="text-xs">
                 <p className="text-gray-500 text-[11px] font-medium">Helpline Numbers</p>
                 <div className="flex flex-col gap-0.5 mt-0.5 font-semibold text-gray-800">
-                  <a href="tel:9759053463" className="hover:text-red-600 transition-colors">
-                    +91 9759053463
+                  <a href="tel:+918445495805" className="hover:text-red-600 transition-colors">
+                    +91 84454 95805 (Bareilly)
                   </a>
-                  <a href="tel:9520667842" className="hover:text-red-600 transition-colors">
-                    +91 9520667842
+                  <a href="tel:+919520667842" className="hover:text-red-600 transition-colors">
+                    +91 95206 67842 (Khatima)
                   </a>
                 </div>
               </div>
@@ -136,7 +136,7 @@ export default function SidebarPopup({ isOpen, onClose }) {
                 <div>
                   <p className="font-bold text-gray-900">Khatima Office:</p>
                   <p className="text-[11px] text-gray-600 leading-snug">
-                    Near Jhankat, Nanakmatta–Khatima Road, Banusi, Khatima, Uttarakhand – 262308
+                    Near Toll Plaza, Nanakmatta–Khatima Road, Banusi, Khatima, Uttarakhand – 262308
                   </p>
                 </div>
               </div>

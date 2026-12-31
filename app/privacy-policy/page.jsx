@@ -137,7 +137,7 @@ export default function PrivacyPolicyPage() {
                   <p><strong>13 Dreams Consultants Private Limited</strong></p>
                   <p>Head Office: Luthra Tower 2nd Floor C 56, Opp. LIC Office, Ekta Nagar, Bareilly, UP 243122</p>
                   <p>Email: <a href={`mailto:${siteConfig.email}`} className="text-red-600 underline">{siteConfig.email}</a></p>
-                  <p>Phone: <a href="tel:+919759053463" className="text-red-600 underline">+91 97590 53463</a></p>
+                  <p>Phone: <a href={`tel:${siteConfig.phone.replace(/\s+/g, '')}`} className="text-red-600 underline">{siteConfig.phone}</a></p>
                 </div>
               </section>
             </div>

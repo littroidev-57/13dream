@@ -262,11 +262,11 @@ export default function ServiceDetailTemplate({
                         Book Free Consultation
                       </Link>
                       <a
-                        href="tel:+919759053463"
+                        href="tel:+918445495805"
                         className="bizwheel-btn theme-2"
                         style={{ display: 'inline-flex', alignItems: 'center', gap: '8px' }}
                       >
-                        <i className="fa-solid fa-phone"></i> +91 97590 53463
+                        <i className="fa-solid fa-phone"></i> +91 84454 95805
                       </a>
                     </div>
                   </div>

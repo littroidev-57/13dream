@@ -467,7 +467,7 @@ export default function IeltsCoachingBareillyPage() {
                 <span>Looking for Our Khatima Branch?</span>
                 <ArrowRight className="w-4 h-4 shrink-0" />
               </h3>
-              <p className="text-xs text-gray-600 mt-1.5">Visit our verified Uttarakhand center near Jhankat, Banusi, Khatima.</p>
+              <p className="text-xs text-gray-600 mt-1.5">Visit our verified Uttarakhand center near Toll Plaza, Banusi, Khatima.</p>
             </Link>
           </div>
         </div>

@@ -138,7 +138,7 @@ export default function ContactPage() {
                   <div>
                     <h5 style={{ fontSize: '16px', fontWeight: '700', color: '#222' }}>Call Us</h5>
                     <p style={{ fontSize: '14px', color: '#555', marginTop: '4px' }}>
-                      <a href="tel:9759053463">+91 9759053463</a> / <a href="tel:9520667842">+91 9520667842</a>
+                      <a href="tel:+918445495805">+91 84454 95805</a> (Bareilly) / <a href="tel:+919520667842">+91 95206 67842</a> (Khatima)
                     </p>
                   </div>
                 </div>
@@ -174,7 +174,7 @@ export default function ContactPage() {
                   <div>
                     <h5 style={{ fontSize: '16px', fontWeight: '700', color: '#222' }}>Khatima Office</h5>
                     <p style={{ fontSize: '13.5px', color: '#555', marginTop: '4px', lineHeight: '1.6' }}>
-                      Near Jhankat, Nanakmatta–Khatima Road, Banusi, Khatima, Uttarakhand – 262308
+                      Near Toll Plaza, Nanakmatta–Khatima Road, Banusi, Khatima, Uttarakhand – 262308
                     </p>
                   </div>
                 </div>

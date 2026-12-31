@@ -128,18 +128,18 @@ export default function Footer() {
                   <i className="fa fa-phone"></i>
                   <div>
                     <a
-                      href="tel:9759053463"
+                      href="tel:+918445495805"
                       target="_blank"
                       rel="noopener noreferrer"
                       className="inline-block py-2 leading-none"
-                    >+91 9759053463</a>
+                    >+91 84454 95805 (Bareilly)</a>
                     <br />
                     <a
-                      href="tel:9520667842"
+                      href="tel:+919520667842"
                       target="_blank"
                       rel="noopener noreferrer"
                       className="inline-block py-2 leading-none"
-                    >+91 9520667842</a>
+                    >+91 95206 67842 (Khatima)</a>
                   </div>
                 </li>
                 <li>
@@ -148,7 +148,7 @@ export default function Footer() {
                 </li>
                 <li>
                   <i className="fa-solid fa-location-dot"></i>
-                  <span>Near Jhankat, Nanakmatta–Khatima Road, Banusi, Khatima, Uttarakhand – 262308</span>
+                  <span>Near Toll Plaza, Nanakmatta–Khatima Road, Banusi, Khatima, Uttarakhand – 262308</span>
                 </li>
                 <li>
                   <i className="fa-solid fa-location-dot"></i>

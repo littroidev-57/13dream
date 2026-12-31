@@ -1031,11 +1031,11 @@ export default function ApplyForm({ defaultCountry = '' }) {
                 </p>
                 <div className="mt-6 flex flex-wrap gap-3">
                   <a
-                    href="tel:+919759053463"
+                    href="tel:+918445495805"
                     className="inline-flex items-center gap-2 bg-red-600 hover:bg-red-700 text-white font-bold px-5 py-2.5 rounded-xl text-sm transition-colors shadow"
                   >
                     <i className="fa-solid fa-phone"></i>
-                    <span>Call +91 9759053463</span>
+                    <span>Call +91 84454 95805</span>
                   </a>
                   <a
                     href="https://wa.me/919759053463?text=Hi%2013%20Dreams,%20I%20want%20to%20apply%20for%20study%20abroad%20counselling"
@@ -1064,7 +1064,7 @@ export default function ApplyForm({ defaultCountry = '' }) {
                     <i className="fa-solid fa-location-dot text-red-400"></i> Khatima Branch Office
                   </h4>
                   <p className="text-gray-300 text-xs sm:text-sm mt-1">
-                    Near Jhankat, Nanakmatta–Khatima Road, Banusi, Khatima, Uttarakhand – 262308
+                    Near Toll Plaza, Nanakmatta–Khatima Road, Banusi, Khatima, Uttarakhand – 262308
                   </p>
                 </div>
               </div>

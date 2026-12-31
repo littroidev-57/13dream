@@ -28,7 +28,7 @@ export default function MobileBottomBar() {
       <div className="grid grid-cols-4 gap-1 items-center max-w-md mx-auto">
         {/* 1. Call Now */}
         <a
-          href="tel:+919759053463"
+          href="tel:+918445495805"
           aria-label="Call 13 Dreams counselor"
           className="flex flex-col items-center justify-center py-1 px-1 rounded-xl active:bg-gray-100 transition-colors group"
         >

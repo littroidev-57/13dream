@@ -28,12 +28,12 @@ const KHATIMA_REVIEW_COUNT = '105';
 const KHATIMA_REVIEW_URL = 'https://g.page/r/Cag9QHikdkYlEAI/review';
 const KHATIMA_MAPS_URL =
   'https://www.google.com/maps/place/13+Dreams+Consultants/data=!4m2!3m1!1s0x0:0x254676a478403da8';
-const KHATIMA_PHONE = '+91 97590 53463';
+const KHATIMA_PHONE = siteConfig.offices[1].telephone;
 
 export const metadata = {
   title: 'Study Abroad Consultants in Khatima | Visa & IELTS',
   description:
-    'Trusted study abroad consultants in Khatima, Uttarakhand (Near Jhankat, Banusi). Free profile evaluation, IELTS & PTE coaching, university admissions, loans, and student visa filing for Canada, UK, Australia, USA, Germany & Europe.',
+    'Trusted study abroad consultants in Khatima, Uttarakhand (Near Toll Plaza, Banusi). Free profile evaluation, IELTS & PTE coaching, university admissions, loans, and student visa filing for Canada, UK, Australia, USA, Germany & Europe.',
   keywords: [
     'Study Abroad Consultants in Khatima',
     'Student Visa Consultant Khatima',
@@ -127,7 +127,7 @@ const FAQS = [
   {
     question: 'Where is the 13 Dreams Consultants office in Khatima?',
     answer:
-      'Our Khatima branch is located at Near Jhankat, Nanakmatta–Khatima Road, Banusi, Khatima, Uttarakhand 262308. We are open Monday to Saturday from 9:30 AM to 5:30 PM (closed Sundays).',
+      'Our Khatima branch is located at Near Toll Plaza, Nanakmatta–Khatima Road, Banusi, Khatima, Uttarakhand 262308. We are open Monday to Saturday from 9:30 AM to 5:30 PM (closed Sundays).',
   },
   {
     question: 'Is the initial study abroad counseling free at your Khatima branch?',
@@ -227,7 +227,7 @@ export default function StudyAbroadConsultantsKhatimaPage() {
             <div className="lg:col-span-7 space-y-6">
               <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-red-50 text-red-700 border border-red-200 text-xs font-bold uppercase tracking-wider">
                 <MapPin className="w-3.5 h-3.5" />
-                <span>Near Jhankat, Banusi • Khatima, Uttarakhand</span>
+                <span>Near Toll Plaza, Banusi • Khatima, Uttarakhand</span>
               </div>
 
               <h1 className="text-3xl sm:text-4xl lg:text-[42px] font-extrabold text-gray-900 tracking-tight leading-tight">
