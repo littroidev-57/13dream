@@ -71,6 +71,8 @@ export default function Footer() {
                 <li><Link href="/apply" > Apply Online</Link></li>
                 <li><Link href="/study-abroad">Study Abroad Guide</Link></li>
                 <li><Link href="/student-visa">Student Visa Assistance</Link></li>
+                <li><Link href="/ielts-coaching-bareilly">IELTS Coaching Bareilly</Link></li>
+                <li><Link href="/study-abroad-consultants-khatima">Khatima Branch</Link></li>
                 <li><Link href="/universities">Top Universities</Link></li>
                 <li><Link href="/courses">In-Demand Courses</Link></li>
                 <li><Link href="/countries">Destinations</Link></li>
