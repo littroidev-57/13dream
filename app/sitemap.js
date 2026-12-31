@@ -7,7 +7,7 @@ import { siteConfig } from '@/lib/siteConfig';
 
 export const revalidate = 3600; // Refresh hourly; also invalidated on blog POST
 
-const SITE_LAST_MODIFIED = new Date('2026-12-26T00:00:00.000Z');
+const SITE_LAST_MODIFIED = new Date('2026-12-31T00:00:00.000Z');
 
 async function getDynamicContent() {
   try {
@@ -35,6 +35,8 @@ export default async function sitemap() {
     { path: '/apply', priority: 1.0, changeFrequency: 'weekly' },
     { path: '/study-abroad', priority: 0.9, changeFrequency: 'weekly' },
     { path: '/student-visa', priority: 0.9, changeFrequency: 'weekly' },
+    { path: '/ielts-coaching-bareilly', priority: 0.95, changeFrequency: 'weekly' },
+    { path: '/study-abroad-consultants-khatima', priority: 0.95, changeFrequency: 'weekly' },
     { path: '/e-magazine', priority: 0.85, changeFrequency: 'monthly' },
     { path: '/universities', priority: 0.85, changeFrequency: 'monthly' },
     { path: '/courses', priority: 0.85, changeFrequency: 'monthly' },
