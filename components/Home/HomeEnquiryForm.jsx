@@ -248,7 +248,7 @@ export default function HomeEnquiryForm({ defaultDestination = '' }) {
 
           <div className="enquiry-left">
             <h2>Enquire Now</h2>
-            <h6>Start your study abroad journey - Fill the form &amp; let us guide you!.</h6>
+            <p className="enquiry-subtitle">Start your study abroad journey - Fill the form &amp; let us guide you!.</p>
             <hr />
             <p>Are you an institute looking for collaboration?</p>
           </div>
@@ -428,6 +428,7 @@ export default function HomeEnquiryForm({ defaultDestination = '' }) {
                 <ResponsiveSelectField
                   id="preferredintake"
                   name="preferredintake"
+                  ariaLabel="When do you plan to start?"
                   value={formData.preferredintake}
                   onChange={handleChange}
                   options={INTAKE_OPTIONS}

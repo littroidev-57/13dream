@@ -3,41 +3,44 @@
 import React, { useEffect, useRef } from 'react';
 import Link from 'next/link';
 
+const cldCard = (url) =>
+  url.replace('/image/upload/', '/image/upload/f_auto,q_auto,w_520,h_390,c_fill/');
+
 const leftDestinations = [
   {
     name: 'UK',
     slug: 'uk',
-    image: 'https://res.cloudinary.com/eikgki2a/image/upload/v1790672799/13dreams/destinations/study_in_uk.jpg',
+    image: cldCard('https://res.cloudinary.com/eikgki2a/image/upload/v1790672799/13dreams/destinations/study_in_uk.jpg'),
     alt: 'Study in UK for Indian students',
   },
   {
     name: 'USA',
     slug: 'usa',
-    image: 'https://res.cloudinary.com/eikgki2a/image/upload/v1790672800/13dreams/destinations/study_in_usa.jpg',
+    image: cldCard('https://res.cloudinary.com/eikgki2a/image/upload/v1790672800/13dreams/destinations/study_in_usa.jpg'),
     alt: 'Study in USA for Indian students',
   },
   {
     name: 'Canada',
     slug: 'canada',
-    image: 'https://res.cloudinary.com/eikgki2a/image/upload/v1790672798/13dreams/destinations/study_in_canada.jpg',
+    image: cldCard('https://res.cloudinary.com/eikgki2a/image/upload/v1790672798/13dreams/destinations/study_in_canada.jpg'),
     alt: 'Study in Canada for Indian students',
   },
   {
     name: 'Australia',
     slug: 'australia',
-    image: 'https://res.cloudinary.com/eikgki2a/image/upload/v1790672763/13dreams/destinations/study_in_australia.jpg',
+    image: cldCard('https://res.cloudinary.com/eikgki2a/image/upload/v1790672763/13dreams/destinations/study_in_australia.jpg'),
     alt: 'Study in Australia for Indian students',
   },
   {
     name: 'Germany',
     slug: 'germany',
-    image: 'https://res.cloudinary.com/eikgki2a/image/upload/v1790672801/13dreams/destinations/study_in_germany.jpg',
+    image: cldCard('https://res.cloudinary.com/eikgki2a/image/upload/v1790672801/13dreams/destinations/study_in_germany.jpg'),
     alt: 'Study in Germany for Indian students',
   },
   {
     name: 'Netherlands',
     slug: 'netherlands',
-    image: 'https://res.cloudinary.com/eikgki2a/image/upload/v1790672804/13dreams/destinations/study_in_netherlands.jpg',
+    image: cldCard('https://res.cloudinary.com/eikgki2a/image/upload/v1790672804/13dreams/destinations/study_in_netherlands.jpg'),
     alt: 'Study in Netherlands for Indian students',
   },
 ];
@@ -46,31 +49,31 @@ const rightDestinations = [
   {
     name: 'Singapore',
     slug: 'singapore',
-    image: 'https://res.cloudinary.com/eikgki2a/image/upload/v1790672803/13dreams/destinations/study_in_singapore.jpg',
+    image: cldCard('https://res.cloudinary.com/eikgki2a/image/upload/v1790672803/13dreams/destinations/study_in_singapore.jpg'),
     alt: 'Study in Singapore for Indian students',
   },
   {
     name: 'New Zealand',
     slug: 'new-zealand',
-    image: 'https://res.cloudinary.com/eikgki2a/image/upload/v1790672801/13dreams/destinations/study_in_new_zealand.jpg',
+    image: cldCard('https://res.cloudinary.com/eikgki2a/image/upload/v1790672801/13dreams/destinations/study_in_new_zealand.jpg'),
     alt: 'Study in New Zealand for Indian students',
   },
   {
     name: 'Switzerland',
     slug: 'switzerland',
-    image: 'https://res.cloudinary.com/eikgki2a/image/upload/v1790672806/13dreams/destinations/study_in_switzerland.jpg',
+    image: cldCard('https://res.cloudinary.com/eikgki2a/image/upload/v1790672806/13dreams/destinations/study_in_switzerland.jpg'),
     alt: 'Study in Switzerland for Indian students',
   },
   {
     name: 'Ireland',
     slug: 'ireland',
-    image: 'https://res.cloudinary.com/eikgki2a/image/upload/v1790672805/13dreams/destinations/study_in_ireland.jpg',
+    image: cldCard('https://res.cloudinary.com/eikgki2a/image/upload/v1790672805/13dreams/destinations/study_in_ireland.jpg'),
     alt: 'Study in Ireland for Indian students',
   },
   {
     name: 'Malta',
     slug: 'malta',
-    image: 'https://res.cloudinary.com/eikgki2a/image/upload/v1790672802/13dreams/destinations/study_in_malta.jpg',
+    image: cldCard('https://res.cloudinary.com/eikgki2a/image/upload/v1790672802/13dreams/destinations/study_in_malta.jpg'),
     alt: 'Study in Malta for Indian students',
   },
 ];
@@ -203,6 +206,10 @@ export default function TopDestinations() {
                     <img
                       src={dest.image}
                       alt={dest.alt}
+                      width={520}
+                      height={390}
+                      loading="lazy"
+                      decoding="async"
                       className="w-full h-full object-cover object-center brightness-[0.88] group-hover:scale-105 transition-transform duration-500"
                     />
                     {/* Centered Text Only */}
@@ -290,6 +297,10 @@ export default function TopDestinations() {
                     <img
                       src={dest.image}
                       alt={dest.alt}
+                      width={520}
+                      height={390}
+                      loading="lazy"
+                      decoding="async"
                       className="w-full h-full object-cover object-center brightness-[0.88] group-hover:scale-105 transition-transform duration-500"
                     />
                     {/* Centered Text Only */}
@@ -341,6 +352,10 @@ export default function TopDestinations() {
                   <img
                     src={dest.image}
                     alt={dest.alt}
+                    width={520}
+                    height={390}
+                    loading="lazy"
+                    decoding="async"
                     className="w-full h-full object-cover brightness-[0.88] group-hover:scale-105 transition-transform duration-300"
                   />
                   {/* Centered Text Only */}

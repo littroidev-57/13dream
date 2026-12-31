@@ -7,7 +7,9 @@ const GoogleRecaptcha = forwardRef(function GoogleRecaptcha(
   ref
 ) {
   const containerRef = useRef(null);
+  const wrapperRef = useRef(null);
   const widgetIdRef = useRef(null);
+  const [shouldLoad, setShouldLoad] = useState(false);
   const [isLoaded, setIsLoaded] = useState(false);
   const siteKey = process.env.NEXT_PUBLIC_RECAPTCHA_SITE_KEY;
 
@@ -28,8 +30,47 @@ const GoogleRecaptcha = forwardRef(function GoogleRecaptcha(
     },
   }));
 
+  // Lazy-load reCAPTCHA only when the widget approaches the viewport
+  // or the user interacts with the enclosing form (saves ~1.4 MB on initial load).
   useEffect(() => {
-    if (!siteKey) return;
+    if (!siteKey || shouldLoad) return;
+    const node = wrapperRef.current;
+    if (!node) return;
+
+    const triggerLoad = () => setShouldLoad(true);
+    const form = node.closest('form');
+    if (form) {
+      form.addEventListener('focusin', triggerLoad, { once: true });
+      form.addEventListener('pointerdown', triggerLoad, { once: true });
+    }
+
+    let observer;
+    if (typeof IntersectionObserver !== 'undefined') {
+      observer = new IntersectionObserver(
+        (entries) => {
+          if (entries.some((entry) => entry.isIntersecting)) {
+            setShouldLoad(true);
+            observer.disconnect();
+          }
+        },
+        { rootMargin: '250px' }
+      );
+      observer.observe(node);
+    } else {
+      setShouldLoad(true);
+    }
+
+    return () => {
+      if (observer) observer.disconnect();
+      if (form) {
+        form.removeEventListener('focusin', triggerLoad);
+        form.removeEventListener('pointerdown', triggerLoad);
+      }
+    };
+  }, [siteKey, shouldLoad]);
+
+  useEffect(() => {
+    if (!siteKey || !shouldLoad) return;
 
     const callbackName = `onRecaptchaLoad_${Math.random().toString(36).substring(2, 9)}`;
 
@@ -105,7 +146,7 @@ const GoogleRecaptcha = forwardRef(function GoogleRecaptcha(
   }
 
   return (
-    <div className={`my-3 overflow-x-auto ${className}`}>
+    <div ref={wrapperRef} className={`my-3 overflow-x-auto ${className}`}>
       <div ref={containerRef} className="recaptcha-wrapper min-h-[78px]" />
     </div>
   );

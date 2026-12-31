@@ -69,8 +69,8 @@ export default function FaqAccordion() {
       <div className="container mx-auto px-4 max-w-5xl">
         {/* Section Header */}
         <div className="text-center max-w-3xl mx-auto mb-12">
-          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-red-50 text-red-600 border border-red-200 text-xs font-bold tracking-wider uppercase mb-4 shadow-sm">
-            <i className="fa-solid fa-circle-question text-red-600"></i>
+          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-red-50 text-red-700 border border-red-200 text-xs font-bold tracking-wider uppercase mb-4 shadow-sm">
+            <i className="fa-solid fa-circle-question text-red-700"></i>
             <span>Frequently Asked Questions</span>
           </div>
           <h2 className="text-3xl sm:text-4xl font-extrabold text-gray-900 tracking-tight leading-tight">
@@ -128,14 +128,14 @@ export default function FaqAccordion() {
         {/* Need more help box */}
         <div className="mt-10 p-6 rounded-2xl bg-gradient-to-r from-red-50 via-white to-red-50 border border-red-200 text-center flex flex-col sm:flex-row items-center justify-between gap-4">
           <div className="text-left">
-            <h4 className="text-base font-bold text-gray-900">Have a specific question about your profile or test scores?</h4>
+            <h3 className="text-base font-bold text-gray-900">Have a specific question about your profile or test scores?</h3>
             <p className="text-xs text-gray-600 mt-1">Speak directly with our senior study abroad counselors in Bareilly & Khatima.</p>
           </div>
           <a
             href="https://wa.me/+919759053463?text=Hi%2013%20Dreams%2C%20I%20have%20a%20question%20regarding%20my%20study%20abroad%20eligibility"
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-[#25D366] hover:bg-[#1faa52] text-white font-bold text-xs sm:text-sm shadow-md shrink-0"
+            className="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-[#15803d] hover:bg-[#166534] text-white font-bold text-xs sm:text-sm shadow-md shrink-0"
             style={{ color: '#ffffff' }}
           >
             <i className="fa-brands fa-whatsapp text-base text-white" style={{ color: '#ffffff' }}></i>

@@ -27,6 +27,9 @@ export default function Footer() {
 
                     src="/img/logo.webp"
                     alt="13 Dreams Consultants Logo White"
+                    width={835}
+                    height={142}
+                    loading="lazy"
                     style={{ width: '220px', maxWidth: '100%', height: 'auto', backgroundColor: 'white', padding: '10px', borderRadius: '10px' }}
                     onError={(e) => {
                       e.currentTarget.onerror = null;
@@ -85,9 +88,16 @@ export default function Footer() {
                   <div className="post-thumb">
                     <Link href={`/blog/${blog.slug}`} title={blog.title}>
                       <img
-                        src={blog.image}
+                        src={
+                          blog.image?.includes('/image/upload/')
+                            ? blog.image.replace('/image/upload/', '/image/upload/f_auto,q_auto,w_128,h_128,c_fill/')
+                            : blog.image
+                        }
                         alt={blog.title}
+                        width={64}
+                        height={64}
                         loading="lazy"
+                        decoding="async"
                       />
                     </Link>
                   </div>
@@ -115,9 +125,19 @@ export default function Footer() {
                 <li>
                   <i className="fa fa-phone"></i>
                   <div>
-                    <a href="tel:9759053463" target="_blank" rel="noopener noreferrer">+91 9759053463</a>
+                    <a
+                      href="tel:9759053463"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-block py-2 leading-none"
+                    >+91 9759053463</a>
                     <br />
-                    <a href="tel:9520667842" target="_blank" rel="noopener noreferrer">+91 9520667842</a>
+                    <a
+                      href="tel:9520667842"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-block py-2 leading-none"
+                    >+91 9520667842</a>
                   </div>
                 </li>
                 <li>

@@ -57,8 +57,8 @@ export default function EligibilityCalculator() {
       <div className="container mx-auto px-4 max-w-7xl relative">
         {/* Section Header */}
         <div className="text-center max-w-3xl mx-auto mb-12">
-          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-red-50 text-red-600 border border-red-200 text-xs font-bold tracking-wider uppercase mb-4 shadow-sm">
-            <i className="fa-solid fa-calculator text-red-600"></i>
+          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-red-50 text-red-700 border border-red-200 text-xs font-bold tracking-wider uppercase mb-4 shadow-sm">
+            <i className="fa-solid fa-calculator text-red-700"></i>
             <span>Instant Profile Evaluation</span>
           </div>
           <h2 className="text-3xl sm:text-4xl font-extrabold text-gray-900 tracking-tight leading-tight">
@@ -246,7 +246,7 @@ export default function EligibilityCalculator() {
                 href={generateWhatsAppMessage()}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="w-full inline-flex items-center justify-center gap-2.5 px-6 py-3.5 rounded-xl bg-[#25D366] hover:bg-[#1faa52] text-white font-bold text-sm shadow-lg shadow-emerald-600/30 transition-all duration-300 transform hover:-translate-y-0.5"
+                className="w-full inline-flex items-center justify-center gap-2.5 px-6 py-3.5 rounded-xl bg-[#15803d] hover:bg-[#166534] text-white font-bold text-sm shadow-lg shadow-emerald-600/30 transition-all duration-300 transform hover:-translate-y-0.5"
                 style={{ color: '#ffffff' }}
               >
                 <i className="fa-brands fa-whatsapp text-lg text-white" style={{ color: '#ffffff' }}></i>

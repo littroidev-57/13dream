@@ -336,9 +336,9 @@ export default function GoogleReviewsSection() {
                       {review.name.charAt(0)}
                     </div>
                     <div>
-                      <h4 className="text-sm font-bold text-gray-900">
+                      <h3 className="text-sm font-bold text-gray-900">
                         {review.name}
-                      </h4>
+                      </h3>
                       <p className="text-[11px] text-gray-500 flex items-center gap-1">
                         <i className="fa-solid fa-location-dot text-red-500 text-[10px]"></i>
                         <span>{review.location}</span>
@@ -385,7 +385,7 @@ export default function GoogleReviewsSection() {
               </div>
 
               {/* Review Footer: Visa tag and date */}
-              <div className="mt-5 pt-3 border-t border-gray-100 flex items-center justify-between text-[11px] text-gray-400">
+              <div className="mt-5 pt-3 border-t border-gray-100 flex items-center justify-between text-[11px] text-gray-600">
                 <span className="font-bold text-red-600 flex items-center gap-1">
                   <i className="fa-solid fa-bolt text-red-500 text-[10px]"></i>
                   {review.visaDays}
@@ -425,7 +425,7 @@ export default function GoogleReviewsSection() {
                 href="https://wa.me/919759053463?text=Hi%2013%20Dreams%2C%20I%20saw%20your%20student%20reviews%20and%20would%20like%20to%20book%20a%20free%20counseling%20session"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-xl bg-emerald-500 hover:bg-emerald-600 text-white text-xs font-bold transition-colors shadow-md"
+                className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-xl bg-[#15803d] hover:bg-[#166534] text-white text-xs font-bold transition-colors shadow-md"
               >
                 <i className="fa-brands fa-whatsapp text-sm"></i>
                 <span>Chat on WhatsApp</span>

@@ -9,8 +9,8 @@ export default function CoachingSection() {
       <div className="container mx-auto px-4 max-w-7xl">
         {/* Section Header */}
         <div className="text-center max-w-3xl mx-auto mb-14">
-          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-red-50 text-red-600 border border-red-200 text-xs font-bold tracking-wider uppercase mb-4 shadow-sm">
-            <i className="fa-solid fa-graduation-cap text-red-600"></i>
+          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-red-50 text-red-700 border border-red-200 text-xs font-bold tracking-wider uppercase mb-4 shadow-sm">
+            <i className="fa-solid fa-graduation-cap text-red-700"></i>
             <span>Best IELTS &amp; PTE Coaching in Bareilly</span>
           </div>
           <h2 className="text-3xl sm:text-4xl font-extrabold text-gray-900 tracking-tight leading-tight">

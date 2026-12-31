@@ -1042,7 +1042,8 @@ img {
   margin-bottom: 12px;
 }
 
-.enquiry-left h6 {
+.enquiry-left h6,
+.enquiry-left .enquiry-subtitle {
   font-size: 15px;
   color: #666666;
   font-weight: 500;
