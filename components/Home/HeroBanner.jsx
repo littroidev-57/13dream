@@ -12,7 +12,7 @@ export default function HeroBanner() {
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
           {/* Left: Text & Action Controls */}
           <div className="lg:col-span-6 flex flex-col items-start space-y-6">
-            <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-red-50 text-red-600 border border-red-200 text-xs font-bold tracking-wider uppercase shadow-sm">
+            <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-red-50 text-red-700 border border-red-200 text-xs font-bold tracking-wider uppercase shadow-sm">
               <span className="w-2 h-2 rounded-full bg-red-600 animate-pulse"></span>
               <span>RANKED #1 IN BAREILLY • BEST VISA FILING &amp; IELTS COACHING</span>
             </div>
@@ -55,7 +55,7 @@ export default function HeroBanner() {
                 href="https://wa.me/+919759053463?text=Hi%2C%20I%20want%20to%20know%20about%20IELTS%2FPTE%20coaching%20and%20study%20visa%20services"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="group inline-flex items-center justify-center gap-2.5 px-6 sm:px-7 py-3.5 rounded-xl bg-[#25D366] hover:bg-[#1faa52] active:bg-[#168a42] text-white font-bold text-sm sm:text-base shadow-lg shadow-emerald-500/25 hover:shadow-xl hover:shadow-emerald-500/40 transition-all duration-300 transform hover:-translate-y-0.5 w-full sm:w-auto text-center"
+                className="group inline-flex items-center justify-center gap-2.5 px-6 sm:px-7 py-3.5 rounded-xl bg-[#15803d] hover:bg-[#166534] active:bg-[#14532d] text-white font-bold text-sm sm:text-base shadow-lg shadow-emerald-600/25 hover:shadow-xl hover:shadow-emerald-600/40 transition-all duration-300 transform hover:-translate-y-0.5 w-full sm:w-auto text-center"
                 style={{ color: '#ffffff' }}
               >
                 <i className="fa-brands fa-whatsapp text-xl text-white transition-transform duration-300 group-hover:scale-110" style={{ color: '#ffffff' }}></i>
@@ -108,6 +108,7 @@ export default function HeroBanner() {
                 width={1024}
                 height={1024}
                 priority
+                fetchPriority="high"
                 sizes="(max-width: 1024px) 100vw, 660px"
                 className="w-full h-auto object-contain block mix-blend-multiply"
               />

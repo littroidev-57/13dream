@@ -12,6 +12,7 @@ export default function ResponsiveSelectField({
   id,
   name,
   label,
+  ariaLabel,
   value,
   onChange,
   error,
@@ -68,6 +69,7 @@ export default function ResponsiveSelectField({
         <select
           id={id}
           name={name}
+          aria-label={!label ? ariaLabel || placeholder || name : undefined}
           value={value}
           onChange={onChange}
           required={required}

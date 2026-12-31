@@ -30,6 +30,8 @@ export default function Navbar({ onToggleMobileNav, isScrolled }) {
               <img
                 src="/img/logo.webp"
                 alt="13 Dreams Consultants Logo"
+                width={835}
+                height={142}
                 className="h-10 sm:h-12 lg:h-[58px] w-auto max-w-[170px] sm:max-w-none object-contain transition-all duration-300"
                 onError={(e) => {
                   e.currentTarget.onerror = null;

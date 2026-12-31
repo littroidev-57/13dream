@@ -1,6 +1,7 @@
 'use client';
 
 import React, { useState, useEffect, useRef } from 'react';
+import Image from 'next/image';
 import toast from 'react-hot-toast';
 import ResponsiveSelectField from '@/components/UI/ResponsiveSelectField';
 
@@ -230,7 +231,7 @@ export default function StepProcessSection() {
       <div>
         <div className="flex items-center justify-between gap-4 mb-3.5">
           {/* Theme Red Phase Tag */}
-          <span className="text-xs font-bold tracking-wider text-red-600 bg-red-50 border border-red-200/80 px-3 py-1 rounded-full uppercase">
+          <span className="text-xs font-bold tracking-wider text-red-700 bg-red-50 border border-red-200/80 px-3 py-1 rounded-full uppercase">
             {step.phase}
           </span>
           <span className="text-3xl md:text-4xl font-extralight text-gray-900 tracking-tight">
@@ -315,10 +316,12 @@ export default function StepProcessSection() {
 
           {/* Mobile Student Journey Hero Card */}
           <div className="mt-6 rounded-3xl overflow-hidden border-2 border-[#dce5f0] shadow-xl relative h-[260px]">
-            <img
+            <Image
               src="/img/homepage/study-abroad-student-journey.jpg"
               alt="International student ready for study abroad journey"
-              className="w-full h-full object-cover"
+              fill
+              sizes="(max-width: 1024px) 100vw, 576px"
+              className="object-cover"
             />
             <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/30 to-transparent pointer-events-none" />
             <div className="absolute top-4 right-4 z-10">
@@ -447,10 +450,12 @@ export default function StepProcessSection() {
                     background: '#0c1a30',
                   }}
                 >
-                  <img
+                  <Image
                     src="/img/homepage/study-abroad-student-journey.jpg"
                     alt="International student ready for study abroad journey with travel luggage and passport"
-                    className="absolute inset-0 w-full h-full object-cover object-center"
+                    fill
+                    sizes="(max-width: 1024px) 100vw, 560px"
+                    className="object-cover object-center"
                   />
 
                   {/* Gradient Overlays */}

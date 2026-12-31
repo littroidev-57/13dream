@@ -10,7 +10,7 @@ export default function ServicesSection() {
       <div className="container mx-auto px-4 max-w-7xl">
         {/* Section Header */}
         <div className="text-center max-w-2xl mx-auto mb-12">
-          <span className="text-red-600 font-bold text-xs uppercase tracking-wider bg-red-50 px-3 py-1 rounded-full border border-red-100">
+          <span className="text-red-700 font-bold text-xs uppercase tracking-wider bg-red-50 px-3 py-1 rounded-full border border-red-100">
             End-to-End Solutions
           </span>
           <h2 className="text-3xl md:text-4xl font-extrabold text-gray-900 tracking-tight mt-3">
@@ -43,9 +43,9 @@ export default function ServicesSection() {
               <div className="mt-8 pt-4 border-t border-gray-200/60">
                 <Link
                   href={`/service/${service.slug}`}
-                  className="inline-flex items-center gap-2 text-sm font-bold text-red-600 hover:text-red-700 transition-colors"
+                  className="inline-flex items-center gap-2 text-sm font-bold text-red-700 hover:text-red-800 transition-colors"
                 >
-                  <span>Learn More</span>
+                  <span>Explore {service.title}</span>
                   <i className="fa-solid fa-circle-arrow-right group-hover:translate-x-1 transition-transform"></i>
                 </Link>
               </div>

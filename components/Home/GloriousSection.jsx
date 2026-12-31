@@ -34,9 +34,9 @@ export default function GloriousSection() {
               <div className={`w-14 h-14 rounded-xl ${item.bg} ${item.color} flex items-center justify-center text-2xl flex-shrink-0 group-hover:scale-110 transition-transform duration-300`}>
                 <i className={item.icon}></i>
               </div>
-              <h6 className="text-base font-bold text-gray-800 leading-snug group-hover:text-red-600 transition-colors">
+              <h2 className="text-base font-bold text-gray-800 leading-snug group-hover:text-red-600 transition-colors">
                 {item.title}
-              </h6>
+              </h2>
             </div>
           ))}
         </div>

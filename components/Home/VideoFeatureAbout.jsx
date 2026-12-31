@@ -135,9 +135,9 @@ export default function VideoFeatureAbout() {
             <h2>
               13 Dreams <span>Consultants Private Limited</span>
             </h2>
-            <h4 className="home-three-subtitle">
+            <h3 className="home-three-subtitle">
               A complete place for immigration and visa services in Bareilly or North India
-            </h4>
+            </h3>
             <p>
               A comprehensive hub for immigration and visa services, 13 Dreams Consultants Private Limited stands out as one of the best visa consultants in the industry. Our journey commenced with a distinct vision of delivering top-notch Education and Visa assistance services to students. With a commitment to excellence and transparency, we prioritize the needs of our clients, ensuring unparalleled support every step of the way.
             </p>
