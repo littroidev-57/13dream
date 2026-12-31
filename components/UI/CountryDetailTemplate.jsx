@@ -225,8 +225,12 @@ export default function CountryDetailTemplate({
                 </div>
                 <p className="text-[11px] leading-relaxed">
                   Offices in Bareilly (UP) &amp; Khatima (Uttarakhand). Call{' '}
-                  <a href="tel:9759053463" className="font-semibold text-red-600 hover:underline">
-                    +91 9759053463
+                  <a href="tel:+918445495805" className="font-semibold text-red-600 hover:underline">
+                    +91 84454 95805
+                  </a>{' '}
+                  or{' '}
+                  <a href="tel:+919520667842" className="font-semibold text-red-600 hover:underline">
+                    +91 95206 67842
                   </a>{' '}
                   for in-person and virtual counseling.
                 </p>

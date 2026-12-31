@@ -539,7 +539,7 @@ export default function MobileMenu({ isOpen, onClose }) {
           {/* Quick Direct Communication Buttons */}
           <div className="grid grid-cols-2 gap-2 text-xs">
             <a
-              href="tel:9759053463"
+              href="tel:+918445495805"
               className="flex items-center justify-center gap-2 py-2 px-2.5 rounded-lg bg-white border border-gray-200 text-gray-700 hover:text-red-600 hover:border-red-200 font-medium transition-colors"
             >
               <i className="fa fa-phone text-red-500"></i>

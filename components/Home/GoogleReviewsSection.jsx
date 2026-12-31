@@ -431,7 +431,7 @@ export default function GoogleReviewsSection() {
                 <span>Chat on WhatsApp</span>
               </a>
               <a
-                href="tel:+919759053463"
+                href={`tel:${siteConfig.phone.replace(/\s+/g, '')}`}
                 className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-white/10 hover:bg-white/20 text-white text-xs font-bold transition-colors"
               >
                 <i className="fa-solid fa-phone text-xs"></i>
