@@ -150,9 +150,7 @@ export default async function ServiceSlugPage({ params }) {
     name: service.title,
     description: service.subtitle || service.description || service.overview,
     provider: {
-      '@type': 'EducationalOrganization',
-      name: siteConfig.siteName,
-      url: siteConfig.siteUrl,
+      '@id': `${siteConfig.siteUrl}/#organization`,
     },
     serviceType: 'Overseas Education & Student Visa Consulting',
     areaServed: 'India',
