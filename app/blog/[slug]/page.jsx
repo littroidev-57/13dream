@@ -100,15 +100,10 @@ export default async function BlogPostPage({ params }) {
     image: blog.image,
     datePublished: blog.publishedAt ? new Date(blog.publishedAt).toISOString() : new Date().toISOString(),
     author: {
-      '@type': 'Organization',
-      name: siteConfig.siteName,
-      url: siteConfig.siteUrl,
+      '@id': `${siteConfig.siteUrl}/#organization`,
     },
     publisher: {
-      '@type': 'EducationalOrganization',
-      name: siteConfig.siteName,
-      url: siteConfig.siteUrl,
-      logo: `${siteConfig.siteUrl}/img/logo.webp`,
+      '@id': `${siteConfig.siteUrl}/#organization`,
     },
     mainEntityOfPage: {
       '@type': 'WebPage',

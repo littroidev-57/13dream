@@ -104,13 +104,6 @@ export default function RootLayout({ children }) {
       name: siteConfig.director,
     },
     foundingDate: '2011',
-    aggregateRating: {
-      '@type': 'AggregateRating',
-      ratingValue: siteConfig.googleRating,
-      reviewCount: siteConfig.googleReviewCount,
-      bestRating: '5',
-      worstRating: '1',
-    },
     knowsAbout: [
       'Visa Filing in Bareilly',
       'IELTS Coaching in Bareilly',
