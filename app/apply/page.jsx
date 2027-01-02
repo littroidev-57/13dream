@@ -76,32 +76,7 @@ export default function ApplyPage() {
       description:
         'Ranked #1 for best visa filing in Bareilly. Comprehensive student visa documentation scrutiny, university shortlisting, GTE/SOP preparation, and interview prep for Australia, Canada, UK, USA, and Europe.',
       provider: {
-        '@type': ['EducationalOrganization', 'LocalBusiness'],
-        name: siteConfig.siteName,
-        url: siteConfig.siteUrl,
-        telephone: siteConfig.phone,
-        email: siteConfig.email,
-        priceRange: '₹0 - Free Consultation',
-        aggregateRating: {
-          '@type': 'AggregateRating',
-          ratingValue: siteConfig.googleRating,
-          reviewCount: siteConfig.googleReviewCount,
-          bestRating: '5',
-          worstRating: '1',
-        },
-        address: siteConfig.offices.map((office) => ({
-          '@type': 'PostalAddress',
-          streetAddress: office.streetAddress,
-          addressLocality: office.addressLocality,
-          addressRegion: office.addressRegion,
-          postalCode: office.postalCode,
-          addressCountry: office.addressCountry,
-        })),
-        geo: siteConfig.offices.map((office) => ({
-          '@type': 'GeoCoordinates',
-          latitude: office.latitude,
-          longitude: office.longitude,
-        })),
+        '@id': `${siteConfig.siteUrl}/#organization`,
       },
       offers: {
         '@type': 'Offer',

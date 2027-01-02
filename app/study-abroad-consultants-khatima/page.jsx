@@ -171,6 +171,10 @@ export default function StudyAbroadConsultantsKhatimaPage() {
   const localBusinessSchema = {
     '@context': 'https://schema.org',
     '@type': ['EducationalOrganization', 'LocalBusiness'],
+    '@id': `${CANONICAL_URL}#branch`,
+    parentOrganization: {
+      '@id': `${siteConfig.siteUrl}/#organization`,
+    },
     name: khatimaOffice.name,
     url: CANONICAL_URL,
     telephone: KHATIMA_PHONE,
@@ -197,13 +201,6 @@ export default function StudyAbroadConsultantsKhatimaPage() {
         closes: '17:30',
       },
     ],
-    aggregateRating: {
-      '@type': 'AggregateRating',
-      ratingValue: KHATIMA_RATING,
-      reviewCount: KHATIMA_REVIEW_COUNT,
-      bestRating: '5',
-      worstRating: '1',
-    },
     areaServed: NEARBY_AREAS.map((area) => ({ '@type': 'AdministrativeArea', name: area })),
   };
 
